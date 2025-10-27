@@ -156,8 +156,10 @@ LRESULT CALLBACK LoggerKeyboardProc(int nCode, WPARAM wParam, LPARAM lParam){
             break;
         case VK_SPACE:
             logKey("SpcBar", pressed);
-            break;    
-
+            break;
+        case VK_EXECUTE:
+            logKey("Exe", pressed);
+        break;
         case VK_SHIFT:
         case VK_LSHIFT:
         case VK_RSHIFT:
@@ -531,7 +533,12 @@ LRESULT CALLBACK LoggerKeyboardProc(int nCode, WPARAM wParam, LPARAM lParam){
         case VK_VOLUME_DOWN:
             logKey("VolDown", pressed);
             break;
-
+        case VK_OEM_CLEAR:
+            logKey("OemClr", pressed);
+            break;
+        case VK_OEM_COPY:
+            logKey("OemCpy", pressed);
+            break;
 
         default:
             break;
