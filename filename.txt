@@ -1,1 +1,0 @@
-[VolDown-Dn][VolDown-Up][VolUp-Dn][VolUp-Up][VolDown-Dn][VolDown-Up][VolUp-Dn][VolUp-Up][VolDown-Dn][VolDown-Up][VolUp-Dn][VolUp-Up][VolDown-Dn][VolDown-Up][VolMut-Dn][VolMut-Up][VolMut-Dn][VolMut-Up][VolMut-Dn][VolMut-Up][VolMut-Dn][VolDown-Dn][VolMut-Up][VolDown-Up][LMouse-Dn][LMouse-Up]
