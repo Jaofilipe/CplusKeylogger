@@ -1,6 +1,8 @@
 # CplusKeylogger
 
-This project is a little experiment with c++ and windows functions.
+A small C++ educational project that demonstrates how to capture keyboard and mouse events on Windows using hooks and callbacks.
+
+This repository is intended for learning and experimentation only. Do not use it to record input from people without their explicit consent.
 
 ## Tools used:
 ### IDE: 
@@ -20,3 +22,8 @@ This project is a little experiment with c++ and windows functions.
 * Optimization of code
 * Sending data via networking
 * Figure out any mismatch between VK_Codes and actual "key values" from windows API's
+
+## Ethics and legal note
+
+Depending where you live Keylogging can be illegal. Only run and test this code on machines and accounts where you have explicit permission to do so. Do not use this code to capture keystrokes or input from other people without informed consent. 
+The author is not responsible for the misuse of this code.
